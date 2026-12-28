@@ -514,7 +514,7 @@ h1,h2,h3{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
     <div class="kick reveal" style="--acc:#3D8BFF"><i></i>Get the apps</div>
     <h2 class="h2 reveal">One tap, no store.</h2>
     <div class="get" id="get-grid"></div>
-    <p class="soon">Live since 28 Dec 2026. Each button opens the app's file on OneDrive: tap Download there, then open it on your phone.</p>
+    <p class="soon">Live since 28 Dec 2026. Tap Download on your phone and the app downloads straight away; then open it to install.</p>
   </div>
 </section>
 
@@ -626,8 +626,8 @@ pick(0);
 const ph=$('phone');ph.addEventListener('pointermove',e=>{const r=ph.getBoundingClientRect();ph.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*18+'deg');ph.style.setProperty('--rx',(-(e.clientY-r.top)/r.height+.5)*12+'deg')});
 ph.addEventListener('pointerleave',()=>{ph.style.removeProperty('--ry');ph.style.removeProperty('--rx')});
 // downloads grid (preview)
-const DL={"keyboard": "https://1drv.ms/u/c/46049E5530934719/IQAtYWyoRTg_SKT-9ifcNa8uAbX_ns6mgEgTSq0Xd08R4Wg?e=SOKcgd", "music": "https://1drv.ms/u/c/46049E5530934719/IQBucTTGaEqwRIJtRk_kLcD2Ab1fEOW9jw4kyNP1g8hMufU?e=N6hzmA", "sky": "https://1drv.ms/u/c/46049E5530934719/IQDTo8d0gIa9TIVI1LvP7Qh_Aa_lHX1reKCT9y1RZLZr78o?e=i5Wx6S", "health": "https://1drv.ms/u/c/46049E5530934719/IQD7jLb-rVY0QL9nS3OKQWIyAS-Y7O-U2OcsIx1w2u4v4dU?e=3c8S3Z", "toll": "https://1drv.ms/u/c/46049E5530934719/IQDLGQHEvmyGQLu3XsNTQceXAeKHBFGDtl3nLJGhkqT6ERg?e=mNnszf", "comics": "https://1drv.ms/u/c/46049E5530934719/IQDdsa4UT4VdQqFdJFOHaUwWAYjUtP0bDNwLj2-aUYbVH0U?e=QFoV2l", "play": "https://1drv.ms/u/c/46049E5530934719/IQD5KTTU4V56RpaH1oK9MQzAAfZdPE9JkipuzT1_KKhCp-U?e=GKL5yz", "clock": "https://1drv.ms/u/c/46049E5530934719/IQASUBDBxXhwS7QIV7PtXvitAbthpEH4gQSy0WZsCGuH84M?e=Dgp6IS", "tools": "https://1drv.ms/u/c/46049E5530934719/IQAEvz_eNO-ETo3HESMdp1CLAVtyqoWheZhtNIYAi5YO-yU"};
-$('get-grid').innerHTML=APPS.map((a,k)=>`<div class="app" style="--c:${a.c};--k:${k}"><div class="ic img" style="background-image:url(icon_${a.id}.webp)"></div><div><b>${a.n.replace('Cipher ','')}</b><span>Android</span></div>${DL[a.id]?`<a class="get-dl" href="${DL[a.id]}" target="_blank" rel="noopener" aria-label="Download ${a.n}">Download</a>`:'<button disabled>Soon</button>'}</div>`).join('')+
+const DL={"keyboard": "https://github.com/rishankmanan/rishankmanan.github.io/releases/download/apps/CipherKeyboard.apk", "music": "https://github.com/rishankmanan/rishankmanan.github.io/releases/download/apps/CipherMusic.apk", "sky": "https://github.com/rishankmanan/rishankmanan.github.io/releases/download/apps/CipherSky.apk", "health": "https://github.com/rishankmanan/rishankmanan.github.io/releases/download/apps/CipherHealth.apk", "toll": "https://github.com/rishankmanan/rishankmanan.github.io/releases/download/apps/CipherToll.apk", "comics": "https://github.com/rishankmanan/rishankmanan.github.io/releases/download/apps/CipherComics.apk", "play": "https://github.com/rishankmanan/rishankmanan.github.io/releases/download/apps/CipherPlay.apk", "clock": "https://github.com/rishankmanan/rishankmanan.github.io/releases/download/apps/CipherClock.apk", "tools": "https://github.com/rishankmanan/rishankmanan.github.io/releases/download/apps/CipherTools.apk"};
+$('get-grid').innerHTML=APPS.map((a,k)=>`<div class="app" style="--c:${a.c};--k:${k}"><div class="ic img" style="background-image:url(icon_${a.id}.webp)"></div><div><b>${a.n.replace('Cipher ','')}</b><span>Android</span></div>${DL[a.id]?`<a class="get-dl" href="${DL[a.id]}" rel="noopener" aria-label="Download ${a.n}">Download</a>`:'<button disabled>Soon</button>'}</div>`).join('')+
  `<div class="app" style="--c:#1FE07F"><div class="ic"></div><div><b>Media Tools</b><span>Mac</span></div><button disabled>Soon</button></div>`;
 
 // scroll progress + nav
