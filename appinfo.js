@@ -1,24 +1,24 @@
 // Details for each app, taken from the apps themselves (About pages, permission notes, What's new) and their release files.
 window.APP_INFO = {
   keyboard: {
-    ver: '2.9', size: '5.4 MB', android: '12', net: 'No internet', widgets: false,
+    ver: '3.0', size: '6.9 MB', android: '12', net: 'No internet', widgets: false,
     shots: [['keyboard_1', 'Typing'], ['keyboard_2', 'Emoji search'], ['keyboard_3', 'Voice: Briefing room'], ['keyboard_4', 'Keyboard settings'], ['keyboard_5', 'Voice settings'], ['keyboard_6', 'Settings']],
     feats: [
       ['mic', 'Your model, on your phone', 'Whisper large-v3 turbo runs on the device. Swap in a different model file whenever you like.'],
       ['nowifi', 'Nothing leaves the phone', 'No internet permission at all. Audio stays in memory and is deleted once it is written out.'],
-      ['spark', 'Autocorrect that learns you', 'Fixes slips the way Gboard does and learns the names and words you use.'],
+      ['spark', 'Autocorrect that reads the sentence', 'Fixes words with two or three slips, picks the word that fits the words before it, suggests the next word, and learns the names and word pairs you use.'],
       ['emoji', 'Every emoji, searchable', 'All emoji up to Unicode 18, big and evenly spaced, with offline search.'],
       ['wave', 'Live voice visualizer', 'Your voice as a live spectrum, or as a waterfall across the Briefing room table.'],
-      ['resize', 'Your size, your feel', 'Resize the keyboard, pick the vibration, key sound and label size.'],
+      ['resize', 'Your size, your feel', 'Resize the keyboard, pick the vibration, key sound and label size. Number, phone and date fields open a number pad.'],
     ],
     perms: [
       ['Microphone', 'Only while you use the mic in the keyboard. The audio stays in memory and is deleted as soon as it is written out.'],
       ['No internet', 'The keyboard has no internet permission, so it cannot connect to anything.'],
-      ['Learned words', 'Stay in the app, encrypted with a key in the phone\'s security chip. You can see and delete them.'],
+      ['Learned words', 'Learned words and the word pairs you type often stay in the app, encrypted with a key in the phone\'s security chip. You can see and delete the words; Clear removes both.'],
       ['Password and card fields', 'No learning and no voice in password, PIN and card fields, or in apps that ask for privacy.'],
       ['No backups', 'Not backed up to Google or copied by Smart Switch. Its screens can\'t be screenshotted.'],
     ],
-    news: ["The keys get the website's look: thin edge rings, a frosted suggestion strip and a soft glow on the key you hold.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour. (in the keyboard's settings)", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
+    news: ["Smarter autocorrect: a new word search fixes words with two or three slips (Finoshung becomes Finishing) in a few milliseconds.", "Context: corrections and suggestions look at the word before, so the word that fits wins.", "Real next-word suggestions after a space, from common word pairs and the pairs you type most.", "A bigger offline dictionary of about 92,000 words, so fewer real words get fixed.", "Backspace right after a fix puts your word back and learns it at once.", "Number, phone and date fields open a number pad by themselves, like Gboard."],
   },
   music: {
     ver: '1.23', size: '6.3 MB', android: '10', net: 'Internet only for casting', widgets: true,
