@@ -1,7 +1,7 @@
 // Details for each app, taken from the apps themselves (About pages, permission notes, What's new) and their release files.
 window.APP_INFO = {
   keyboard: {
-    ver: '2.8', size: '5.3 MB', android: '12', net: 'No internet', widgets: false,
+    ver: '2.9', size: '5.4 MB', android: '12', net: 'No internet', widgets: false,
     shots: [['keyboard_1', 'Typing'], ['keyboard_2', 'Emoji search'], ['keyboard_3', 'Voice: Briefing room'], ['keyboard_4', 'Keyboard settings'], ['keyboard_5', 'Voice settings'], ['keyboard_6', 'Settings']],
     feats: [
       ['mic', 'Your model, on your phone', 'Whisper large-v3 turbo runs on the device. Swap in a different model file whenever you like.'],
@@ -18,10 +18,10 @@ window.APP_INFO = {
       ['Password and card fields', 'No learning and no voice in password, PIN and card fields, or in apps that ask for privacy.'],
       ['No backups', 'Not backed up to Google or copied by Smart Switch. Its screens can\'t be screenshotted.'],
     ],
-    news: ['The Briefing room is zoomed in on the table, so the voice waterfall fills the screen, with neon lights in the room.', 'A Gboard-style emoji page with big, evenly spaced emoji and a category strip.', 'Emoji search by name or word, for every emoji up to Unicode 18.'],
+    news: ["The keys get the website's look: thin edge rings, a frosted suggestion strip and a soft glow on the key you hold.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour. (in the keyboard's settings)", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   music: {
-    ver: '1.22', size: '6.2 MB', android: '10', net: 'Internet only for casting', widgets: true,
+    ver: '1.23', size: '6.3 MB', android: '10', net: 'Internet only for casting', widgets: true,
     shots: [['music_1', 'Playing'], ['music_2', 'Queues'], ['music_3', 'Folders'], ['music_4', 'Library'], ['music_5', 'Settings']],
     feats: [
       ['queue', 'Many queues', 'Keep several queues going, each remembering its place, like "Evening drive".'],
@@ -38,10 +38,10 @@ window.APP_INFO = {
       ['Play in the background', 'Keeps music playing with the screen off. Nothing runs while music is paused and the app is closed.'],
       ['Internet and network state', 'Only for casting: the device you pick fetches the songs from this phone over your Wi-Fi. Nothing is uploaded.'],
     ],
-    news: ['The home screen widgets keep one size whatever your phone\'s screen zoom.', 'Bigger album art on Playing, and the app is about 5 MB smaller.', 'Song info shows the file size.'],
+    news: ["A spinning record behind the album art on Playing and a moving equaliser beside the title. Both stop when you pause.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   sky: {
-    ver: '5.9', size: '1.0 MB', android: '8', net: 'Internet for forecasts', widgets: true,
+    ver: '6.0', size: '1.1 MB', android: '8', net: 'Internet for forecasts', widgets: true,
     shots: [['sky_2', 'Sources: compared live'], ['sky_1', 'Sky'], ['sky_3', 'Places'], ['sky_4', 'Widget'], ['sky_5', 'Settings']],
     feats: [
       ['compare', 'Every forecast, side by side', 'Open-Meteo, the National Weather Service and MET Norway compared live, so you see where they agree and where they don\'t.'],
@@ -58,10 +58,10 @@ window.APP_INFO = {
       ['Run at startup', 'Starts the widget\'s refresh again after the phone restarts.'],
       ['No tracking', 'No accounts, no ads, no analytics. Keys you add stay on this phone.'],
     ],
-    news: ['Keeps one size whatever your phone\'s screen zoom, app and widgets alike.', 'A softer light theme, with outlined weather symbols.', 'Deeper colours for rain chance, rain start and the hourly chart in light mode.'],
+    news: ["The sky on Today moves like the website's: drifting clouds, with rain and lightning only when it's wet. The Next hours line draws in and the bars rise.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   health: {
-    ver: '3.13', size: '1.4 MB', android: '8', net: 'No internet', widgets: true,
+    ver: '3.14', size: '1.5 MB', android: '8', net: 'No internet', widgets: true,
     shots: [['health_1', 'Fast'], ['health_2', 'Water'], ['health_3', 'Settings']],
     feats: [
       ['hourglass', 'A real hourglass', 'The sand on top is the time left in your fast, with sand falling while you fast.'],
@@ -77,11 +77,11 @@ window.APP_INFO = {
       ['Nothing else', 'No health data access, no internet, no accounts, no ads, no analytics.'],
       ['Not medical advice', 'Fasting stages are general descriptions; timings vary from person to person.'],
     ],
-    news: ['Two trackers: Fast and Water.', 'A real hourglass for your fast; End fast turns it over.', 'A glass bottle that pours when you add a drink.'],
+    news: ["The stage your fast is in now beats softly, and the week's bars rise when you open the page.", "Fixed: in Light mode, the stages you've reached show orange again.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   toll: {
-    ver: '1.9', size: '1.2 MB', android: '8', net: 'Internet for live prices', widgets: false,
-    shots: [['toll_1', 'States'], ['toll_2', 'Map'], ['toll_3', 'Roads'], ['toll_4', 'Settings']],
+    ver: '2.0', size: '1.3 MB', android: '8', net: 'Internet for live prices', widgets: false,
+    shots: [['toll_1', 'States'], ['toll_2', 'Map'], ['toll_3', 'Roads'], ['toll_4', 'Road: lanes and live car']],
     feats: [
       ['road', 'Live express lane prices', 'From WSDOT and 511, as they change with traffic.'],
       ['map', 'A map of every toll', 'Express lanes, bridges and tunnels, with prices on the map.'],
@@ -95,10 +95,10 @@ window.APP_INFO = {
       ['Not used', 'No location, notifications, contacts, camera, background work, accounts, ads or analytics.'],
       ['Your codes', 'Stored only on this phone and never sent anywhere except to the service they belong to.'],
     ],
-    news: ['The welcome tour glides from step to step.', 'A short welcome tour of the app, and Agent Cipher in the corner of the Map, Roads and Settings.'],
+    news: ["The road page shows the road like the website: lit edges, a dark road bed and lane lines that flow, with a car driving the way you picked (north, south, east or west).", "Prices flip when they change.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   comics: {
-    ver: '1.1', size: '0.9 MB', android: '10', net: 'No internet', widgets: false,
+    ver: '1.2', size: '1.1 MB', android: '10', net: 'No internet', widgets: false,
     shots: [['comics_1', 'Shelf'], ['comics_2', 'Series'], ['comics_3', 'Reading'], ['comics_4', 'View options']],
     feats: [
       ['shelf', 'Your shelf', 'Collections, series and reading orders, with where you left off.'],
@@ -114,10 +114,10 @@ window.APP_INFO = {
       ['Notifications, optional', 'Shows import progress while big batches copy in the background.'],
       ['Runs while adding comics', 'A copy keeps going if you leave the app, and stops when the list is done.'],
     ],
-    news: ['The app keeps one size whatever your phone\'s screen zoom.', 'Shelf, collections, series and reading orders, with page turns, bookmarks and two-page spreads.'],
+    news: ["Settings icons in the comic look: yellow tiles with an ink outline.", "A soft glint across the tab bar.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   play: {
-    ver: '3.4', size: '1.3 MB', android: '8', net: 'No internet', widgets: true,
+    ver: '3.5', size: '1.4 MB', android: '8', net: 'No internet', widgets: true,
     shots: [['play_2', 'The widget suite'], ['play_1', 'Now playing']],
     feats: [
       ['widget', 'A stable widget suite', '2 × 1, 2 × 2, 2 × 3 and 4-wide widgets that keep the layout you size them to, at every screen zoom.'],
@@ -131,10 +131,10 @@ window.APP_INFO = {
       ['Notifications, optional', 'Only for the tap-to-resume prompt.'],
       ['No internet', 'This app cannot go online. Song details and album art stay on this phone.'],
     ],
-    news: ['Keeps one size whatever your phone\'s screen zoom.', 'Widgets keep the layout you size them to.', 'A new tall 2 × 3 widget and a 2 × 1 pill.'],
+    news: ["A spinning record behind the album art on Now playing and a moving equaliser beside the title. Both stop when you pause.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   clock: {
-    ver: '2.0', size: '1.3 MB', android: '8', net: 'No internet', widgets: true,
+    ver: '2.1', size: '1.4 MB', android: '8', net: 'No internet', widgets: true,
     shots: [['clock_1', 'Alarm'], ['clock_2', 'World clock'], ['clock_3', 'Stopwatch'], ['clock_4', 'Timer'], ['clock_5', 'Settings']],
     feats: [
       ['clock', 'Alarms you can trust', 'Rings at the volume you set, with snooze and repeat for each alarm.'],
@@ -151,10 +151,10 @@ window.APP_INFO = {
       ['Run at startup', 'Sets your alarms again after a restart, an update or a time zone change.'],
       ['No tracking', 'No internet access, no location, no accounts, no ads, no analytics.'],
     ],
-    news: ['Alarms ring at the volume you set, then put yours back.', 'Several timers at once, and snooze and repeat for each alarm.', 'A time zone converter, alarm groups and read aloud.'],
+    news: ["Buttons and tiles line up in the same columns on every page, and every switch sits on one line.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   tools: {
-    ver: '3.2', size: '1.2 MB', android: '8', net: 'No internet', widgets: true,
+    ver: '3.3', size: '1.3 MB', android: '8', net: 'No internet', widgets: true,
     shots: [['tools_1', 'Calculator'], ['tools_2', 'Battery'], ['tools_3', 'Compass'], ['tools_4', 'Settings']],
     feats: [
       ['battery', 'Battery for every device', 'The battery level of your earbuds, watch and other Bluetooth devices.'],
@@ -171,6 +171,6 @@ window.APP_INFO = {
       ['Notifications (Battery)', 'Only for the low battery alert, if you turn it on.'],
       ['No tracking', 'No internet access, no accounts, no ads, no analytics.'],
     ],
-    news: ['Battery, Compass, Calculator, Apps and Tiles in one app.', '16 quick panel tiles, each with your own label, icon and look.', 'Every control lights and presses in its own shape, with a vibration you feel.'],
+    news: ["The battery ring glows and fills in when you open Battery, and the calculator's operator keys glow.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
 };

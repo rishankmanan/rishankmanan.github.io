@@ -102,15 +102,7 @@ h1,h2,h3{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
 </header>
 
 <style>
-.marq{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;background:#0d0f14}
-.marq .row{display:flex;gap:46px;width:max-content;animation:marq 38s linear infinite}
-.marq .row+.row{margin-top:12px;animation-direction:reverse;animation-duration:46s}
-.marq .row+.row span{font-size:15px;font-weight:700;color:rgba(247,248,250,.3)}
-.marq span{font-weight:800;font-size:22px;color:var(--faint);white-space:nowrap;display:flex;align-items:center;gap:46px}
-.marq span::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--c,var(--rose));box-shadow:0 0 10px var(--c,var(--rose))}
-@keyframes marq{to{transform:translateX(-50%)}}
 </style>
-<div class="marq" id="marqBox" aria-hidden="true"><div class="row" id="marq"></div><div class="row" id="marq2"></div></div>
 
 <style>
 .apps{position:relative;--acc:var(--teal);transition:--acc .5s;overflow-x:clip}
@@ -454,6 +446,7 @@ h1,h2,h3{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
 .app .ic{animation:icg 3.6s ease-in-out infinite;animation-delay:calc(var(--k)*-.4s)}
 @keyframes icg{50%{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 45%,transparent),0 0 18px color-mix(in srgb,var(--c) 40%,transparent)}}
 .app .ic::after{content:"";position:absolute;inset:9px;background:var(--c);-webkit-mask:url(agent.webp) center/contain no-repeat;mask:url(agent.webp) center/contain no-repeat}
+.app .ic.img{background-size:cover;background-position:center}.app .ic.img::after{display:none}
 .app b{display:block;font-size:16px}.app span{color:var(--faint);font-size:13px;font-weight:600}
 .app button{margin-left:auto;height:34px;padding:0 14px;border-radius:17px;border:0;background:rgba(255,255,255,.08);color:var(--faint);font:700 13px Inter}
 .soon{color:var(--faint);font-size:13px;margin-top:18px}
@@ -536,7 +529,7 @@ footer .brand{color:var(--ink)}
  .lede{font-size:15px;margin-top:10px}
  .kick{font-size:13px;margin-bottom:10px}
  .hero h1{font-size:38px}.hero p{font-size:15px;margin:16px 0 22px}.btn{height:44px;padding:0 18px;font-size:14px}
- .marq{padding:12px 0}.marq span{font-size:17px}.marq .row+.row span{font-size:13px}
+
  .chipbar{margin-top:18px}.chip{height:38px;padding:0 14px;font-size:13px}
  .facts{gap:8px;margin-top:18px}.fact{height:36px;padding:0 10px 0 8px;gap:7px}.fact svg{width:16px;height:16px}.fact b{font-size:13px}.fact span{font-size:12px}
  .more{margin-top:14px}.mhead h3{font-size:19px}.mtabs button{height:34px;font-size:13px}.mbody{margin-top:14px;min-height:0}
@@ -558,10 +551,6 @@ footer .brand{color:var(--ink)}
 
 const $=i=>document.getElementById(i);const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const nav=$('nav'); addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
-// marquee
-const names=APPS.map(a=>`<span>${a.n}</span>`).join('')+'<span>Watch faces</span><span>Cipher Media Tools</span>';
-const names1=APPS.map(a=>`<span style="--c:${a.c}">${a.n}</span>`).join('')+'<span style="--c:#A66BFF">Watch faces</span><span style="--c:#1FE07F">Cipher Media Tools</span>';$('marq').innerHTML=names1+names1;
-const tags=['On-device voice','No ads','No accounts','Dark and light','Widgets','Haptics','Offline','Encrypted words','Unicode 18 emoji','Charging animations'].map((t,i)=>`<span style="--c:${APPS[i%APPS.length].c}">${t}</span>`).join('');$('marq2').innerHTML=tags+tags;
 // counters
 const count=(el,to)=>{let s=null;const f=t=>{s??=t;const p=Math.min(1,(t-s)/1200);el.textContent=Math.round(to*(1-(1-p)**3));p<1&&requestAnimationFrame(f)};requestAnimationFrame(f)};
 
@@ -632,7 +621,7 @@ pick(0);
 const ph=$('phone');ph.addEventListener('pointermove',e=>{const r=ph.getBoundingClientRect();ph.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*18+'deg');ph.style.setProperty('--rx',(-(e.clientY-r.top)/r.height+.5)*12+'deg')});
 ph.addEventListener('pointerleave',()=>{ph.style.removeProperty('--ry');ph.style.removeProperty('--rx')});
 // downloads grid (preview)
-$('get-grid').innerHTML=APPS.map((a,k)=>`<div class="app" style="--c:${a.c};--k:${k}"><div class="ic"></div><div><b>${a.n.replace('Cipher ','')}</b><span>Android</span></div><button disabled>Soon</button></div>`).join('')+
+$('get-grid').innerHTML=APPS.map((a,k)=>`<div class="app" style="--c:${a.c};--k:${k}"><div class="ic img" style="background-image:url(icon_${a.id}.webp)"></div><div><b>${a.n.replace('Cipher ','')}</b><span>Android</span></div><button disabled>Soon</button></div>`).join('')+
  `<div class="app" style="--c:#1FE07F"><div class="ic"></div><div><b>Media Tools</b><span>Mac</span></div><button disabled>Soon</button></div>`;
 
 // scroll progress + nav
@@ -644,7 +633,7 @@ const scr=$('scr'),FINAL=scr.textContent,GL='#$%&@01<>/\\ABCDEFX';
 if(!RM){let f=0;const tot=26;const step=()=>{f++;scr.textContent=[...FINAL].map((c,i)=>c===' '||i<f/tot*FINAL.length?c:GL[Math.random()*GL.length|0]).join('');if(f<tot)setTimeout(step,45);else scr.textContent=FINAL};setTimeout(step,350)}
 // pause animations of a block while it is off screen (battery)
 const pio=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('paused',!e.isIntersecting)),{rootMargin:'100px'});
-['top','marqBox','apps','live','keyboard','wristSec','privacy','get'].forEach(id=>{const el=$(id);el&&pio.observe(el)});
+['top','apps','live','keyboard','wristSec','privacy','get'].forEach(id=>{const el=$(id);el&&pio.observe(el)});
 document.querySelectorAll('.beam').forEach(b=>pio.observe(b));
 // sky rain
 const rain=$('rain');rain.innerHTML=Array.from({length:innerWidth<600?14:22},(_,i)=>`<i style="left:${Math.random()*110}%;animation-delay:${(-Math.random()*1.1).toFixed(2)}s;animation-duration:${(.8+Math.random()*.6).toFixed(2)}s"></i>`).join('');
