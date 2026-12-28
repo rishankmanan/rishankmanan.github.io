@@ -1,7 +1,7 @@
 // Details for each app, taken from the apps themselves (About pages, permission notes, What's new) and their release files.
 window.APP_INFO = {
   keyboard: {
-    ver: '3.0', size: '6.9 MB', android: '12', net: 'No internet', widgets: false,
+    ver: '3.1', size: '6.9 MB', android: '12', net: 'No internet', widgets: false,
     shots: [['keyboard_1', 'Typing'], ['keyboard_2', 'Emoji search'], ['keyboard_3', 'Voice: Briefing room'], ['keyboard_4', 'Keyboard settings'], ['keyboard_5', 'Voice settings'], ['keyboard_6', 'Settings']],
     feats: [
       ['mic', 'Your model, on your phone', 'Whisper large-v3 turbo runs on the device. Swap in a different model file whenever you like.'],
@@ -18,7 +18,7 @@ window.APP_INFO = {
       ['Password and card fields', 'No learning and no voice in password, PIN and card fields, or in apps that ask for privacy.'],
       ['No backups', 'Not backed up to Google or copied by Smart Switch. Its screens can\'t be screenshotted.'],
     ],
-    news: ["Smarter autocorrect: a new word search fixes words with two or three slips (Finoshung becomes Finishing) in a few milliseconds.", "Context: corrections and suggestions look at the word before, so the word that fits wins.", "Real next-word suggestions after a space, from common word pairs and the pairs you type most.", "A bigger offline dictionary of about 92,000 words, so fewer real words get fixed.", "Backspace right after a fix puts your word back and learns it at once.", "Number, phone and date fields open a number pad by themselves, like Gboard."],
+    news: ["A whiter light mode: the Stone keys now sit on a clean white background instead of the yellowish one.", "Smarter autocorrect: a new word search fixes words with two or three slips (Finoshung becomes Finishing) in a few milliseconds.", "Context: corrections and suggestions look at the word before, so the word that fits wins.", "Real next-word suggestions after a space, from common word pairs and the pairs you type most.", "A bigger offline dictionary of about 92,000 words, so fewer real words get fixed.", "Backspace right after a fix puts your word back and learns it at once.", "Number, phone and date fields open a number pad by themselves, like Gboard."],
   },
   music: {
     ver: '1.23', size: '6.3 MB', android: '10', net: 'Internet only for casting', widgets: true,
