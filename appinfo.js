@@ -1,7 +1,7 @@
 // Details for each app, taken from the apps themselves (About pages, permission notes, What's new) and their release files.
 window.APP_INFO = {
   keyboard: {
-    ver: '3.1', size: '6.9 MB', android: '12', net: 'No internet', widgets: false,
+    ver: '3.2', size: '7.0 MB', android: '12', net: 'No internet', widgets: false,
     shots: [['keyboard_1', 'Typing'], ['keyboard_2', 'Emoji search'], ['keyboard_3', 'Voice: Briefing room'], ['keyboard_4', 'Keyboard settings'], ['keyboard_5', 'Voice settings'], ['keyboard_6', 'Settings']],
     feats: [
       ['mic', 'Your model, on your phone', 'Whisper large-v3 turbo runs on the device. Swap in a different model file whenever you like.'],
@@ -18,10 +18,10 @@ window.APP_INFO = {
       ['Password and card fields', 'No learning and no voice in password, PIN and card fields, or in apps that ask for privacy.'],
       ['No backups', 'Not backed up to Google or copied by Smart Switch. Its screens can\'t be screenshotted.'],
     ],
-    news: ["A whiter light mode: the Stone keys now sit on a clean white background instead of the yellowish one.", "Smarter autocorrect: a new word search fixes words with two or three slips (Finoshung becomes Finishing) in a few milliseconds.", "Context: corrections and suggestions look at the word before, so the word that fits wins.", "Real next-word suggestions after a space, from common word pairs and the pairs you type most.", "A bigger offline dictionary of about 92,000 words, so fewer real words get fixed.", "Backspace right after a fix puts your word back and learns it at once.", "Number, phone and date fields open a number pad by themselves, like Gboard."],
+    news: ["Sturdier pages: if something stops the app page from drawing, it now says so with Try again instead of going blank, and a new Problem log in Settings notes what happened, kept only on this phone.", "A whiter light mode: the Stone keys now sit on a clean white background instead of the yellowish one.", "Smarter autocorrect: a new word search fixes words with two or three slips (Finoshung becomes Finishing) in a few milliseconds.", "Context: corrections and suggestions look at the word before, so the word that fits wins.", "Real next-word suggestions after a space, from common word pairs and the pairs you type most.", "A bigger offline dictionary of about 92,000 words, so fewer real words get fixed.", "Backspace right after a fix puts your word back and learns it at once.", "Number, phone and date fields open a number pad by themselves, like Gboard."],
   },
   music: {
-    ver: '1.23', size: '6.3 MB', android: '10', net: 'Internet only for casting', widgets: true,
+    ver: '1.24', size: '6.3 MB', android: '10', net: 'Internet only for casting', widgets: true,
     shots: [['music_1', 'Playing'], ['music_2', 'Queues'], ['music_3', 'Folders'], ['music_4', 'Library'], ['music_5', 'Settings']],
     feats: [
       ['queue', 'Many queues', 'Keep several queues going, each remembering its place, like "Evening drive".'],
@@ -38,7 +38,7 @@ window.APP_INFO = {
       ['Play in the background', 'Keeps music playing with the screen off. Nothing runs while music is paused and the app is closed.'],
       ['Internet and network state', 'Only for casting: the device you pick fetches the songs from this phone over your Wi-Fi. Nothing is uploaded.'],
     ],
-    news: ["A spinning record behind the album art on Playing and a moving equaliser beside the title. Both stop when you pause.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
+    news: ["No more swiping between tabs: tabs change only from the bottom bar.", "Sturdier pages: if something stops a page from drawing, it now says so with Try again instead of going blank, and a new Problem log in Settings notes what happened, kept only on this phone.", "A spinning record behind the album art on Playing and a moving equaliser beside the title. Both stop when you pause.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   sky: {
     ver: '6.0', size: '1.1 MB', android: '8', net: 'Internet for forecasts', widgets: true,
@@ -80,7 +80,7 @@ window.APP_INFO = {
     news: ["The stage your fast is in now beats softly, and the week's bars rise when you open the page.", "Fixed: in Light mode, the stages you've reached show orange again.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   toll: {
-    ver: '2.0', size: '1.3 MB', android: '8', net: 'Internet for live prices', widgets: false,
+    ver: '2.1', size: '1.3 MB', android: '8', net: 'Internet for live prices', widgets: false,
     shots: [['toll_1', 'States'], ['toll_2', 'Map'], ['toll_3', 'Roads'], ['toll_4', 'Road: lanes and live car']],
     feats: [
       ['road', 'Live express lane prices', 'From WSDOT and 511, as they change with traffic.'],
@@ -95,10 +95,10 @@ window.APP_INFO = {
       ['Not used', 'No location, notifications, contacts, camera, background work, accounts, ads or analytics.'],
       ['Your codes', 'Stored only on this phone and never sent anywhere except to the service they belong to.'],
     ],
-    news: ["The road page shows the road like the website: lit edges, a dark road bed and lane lines that flow, with a car driving the way you picked (north, south, east or west).", "Prices flip when they change.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
+    news: ["Sturdier pages: if something stops a page from drawing, it now says so with Try again instead of going blank, and a new Problem log in Settings notes what happened, kept only on this phone.", "The road page shows the road like the website: lit edges, a dark road bed and lane lines that flow, with a car driving the way you picked (north, south, east or west).", "Prices flip when they change.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   comics: {
-    ver: '1.2', size: '1.1 MB', android: '10', net: 'No internet', widgets: false,
+    ver: '1.3', size: '1.1 MB', android: '10', net: 'No internet', widgets: false,
     shots: [['comics_1', 'Shelf'], ['comics_2', 'Series'], ['comics_3', 'Reading'], ['comics_4', 'View options']],
     feats: [
       ['shelf', 'Your shelf', 'Collections, series and reading orders, with where you left off.'],
@@ -114,7 +114,7 @@ window.APP_INFO = {
       ['Notifications, optional', 'Shows import progress while big batches copy in the background.'],
       ['Runs while adding comics', 'A copy keeps going if you leave the app, and stops when the list is done.'],
     ],
-    news: ["Settings icons in the comic look: yellow tiles with an ink outline.", "A soft glint across the tab bar.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
+    news: ["Sturdier pages: if something stops a page from drawing, it now says so with Try again instead of going blank, and a new Problem log in Settings notes what happened, kept only on this phone.", "Settings icons in the comic look: yellow tiles with an ink outline.", "A soft glint across the tab bar.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   play: {
     ver: '3.5', size: '1.4 MB', android: '8', net: 'No internet', widgets: true,
@@ -134,7 +134,7 @@ window.APP_INFO = {
     news: ["A spinning record behind the album art on Now playing and a moving equaliser beside the title. Both stop when you pause.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   clock: {
-    ver: '2.1', size: '1.4 MB', android: '8', net: 'No internet', widgets: true,
+    ver: '2.2', size: '1.4 MB', android: '8', net: 'No internet', widgets: true,
     shots: [['clock_1', 'Alarm'], ['clock_2', 'World clock'], ['clock_3', 'Stopwatch'], ['clock_4', 'Timer'], ['clock_5', 'Settings']],
     feats: [
       ['clock', 'Alarms you can trust', 'Rings at the volume you set, with snooze and repeat for each alarm.'],
@@ -151,7 +151,7 @@ window.APP_INFO = {
       ['Run at startup', 'Sets your alarms again after a restart, an update or a time zone change.'],
       ['No tracking', 'No internet access, no location, no accounts, no ads, no analytics.'],
     ],
-    news: ["Buttons and tiles line up in the same columns on every page, and every switch sits on one line.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
+    news: ["No more swiping between tabs: tabs change only from the bottom bar.", "Sturdier pages: if something stops a page from drawing, it now says so with Try again instead of going blank, and a new Problem log in Settings notes what happened, kept only on this phone.", "Buttons and tiles line up in the same columns on every page, and every switch sits on one line.", "The look of the Cipher website: glass cards, a soft glint across the tab bar, and the option you pick lit in the page colour.", "An icon beside every setting, and the switches and arrows on each settings page line up in one column.", "A new 3D app icon in the Cipher look: glass and light, made with Google Gemini, matching the other Cipher apps."],
   },
   tools: {
     ver: '3.3', size: '1.3 MB', android: '8', net: 'No internet', widgets: true,
